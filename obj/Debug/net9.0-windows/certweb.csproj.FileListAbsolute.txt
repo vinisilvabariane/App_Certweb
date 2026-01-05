@@ -1,0 +1,17 @@
+C:\Repositories\certweb\bin\Debug\net9.0-windows\certweb.exe
+C:\Repositories\certweb\bin\Debug\net9.0-windows\certweb.deps.json
+C:\Repositories\certweb\bin\Debug\net9.0-windows\certweb.runtimeconfig.json
+C:\Repositories\certweb\bin\Debug\net9.0-windows\certweb.dll
+C:\Repositories\certweb\bin\Debug\net9.0-windows\certweb.pdb
+C:\Repositories\certweb\obj\Debug\net9.0-windows\certweb.Form1.resources
+C:\Repositories\certweb\obj\Debug\net9.0-windows\certweb.csproj.GenerateResource.cache
+C:\Repositories\certweb\obj\Debug\net9.0-windows\certweb.GeneratedMSBuildEditorConfig.editorconfig
+C:\Repositories\certweb\obj\Debug\net9.0-windows\certweb.AssemblyInfoInputs.cache
+C:\Repositories\certweb\obj\Debug\net9.0-windows\certweb.AssemblyInfo.cs
+C:\Repositories\certweb\obj\Debug\net9.0-windows\certweb.csproj.CoreCompileInputs.cache
+C:\Repositories\certweb\obj\Debug\net9.0-windows\certweb.dll
+C:\Repositories\certweb\obj\Debug\net9.0-windows\refint\certweb.dll
+C:\Repositories\certweb\obj\Debug\net9.0-windows\certweb.pdb
+C:\Repositories\certweb\obj\Debug\net9.0-windows\certweb.genruntimeconfig.cache
+C:\Repositories\certweb\obj\Debug\net9.0-windows\ref\certweb.dll
+C:\Repositories\certweb\obj\Debug\net9.0-windows\certweb.Properties.Resources.resources
